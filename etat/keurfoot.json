@@ -2753,7 +2753,7 @@
     },
     {
       "id": "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9",
-      "origine": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pyramids_vs_RS_Berkane_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "origine": "https://live.staticflickr.com/7126/8170068288_96e9aa0a58_b.jpg"
     },
     {
       "id": "ce6b1bb3bde38aa95f988311fd2b4d0cd70df90f",
@@ -2883,7 +2883,7 @@
     "943b380ba30f3a9885337b486fbe02b1de783011": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%D8%B7%D9%82%D9%85_%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2_%D9%85%D9%88%D8%B3%D9%85%D9%8A_2021-22%2B2022-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "ce6b1bb3bde38aa95f988311fd2b4d0cd70df90f": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sammuel_Eto%27o_Fils_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "15da5da81a720561b96653e1ef54979535eaac5f": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Abdallah_Sima_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pyramids_vs_RS_Berkane_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9": "https://live.staticflickr.com/7126/8170068288_96e9aa0a58_b.jpg",
     "224bff3c126b7cf20ab43f1b23fa6d097daaa9e5": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Senegal_Beach_Soccer_Team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "refusees": {
@@ -2980,6 +2980,12 @@
       "https://upload.wikimedia.org/wikipedia/commons/d/d3/Best_results_of_countries_in_the_FIFA_U-17_World_Cup-ar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "https://upload.wikimedia.org/wikipedia/commons/1/12/Shrewsbury_Town_v_Shrewsbury_Youth_football_match_%281455555%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/a/a3/Shrewsbury_Town_v_Shrewsbury_Youth_football_match_%281455557%29.jpg"
+    ],
+    "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9": [
+      "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pyramids_vs_RS_Berkane_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "https://upload.wikimedia.org/wikipedia/commons/7/76/Morocco_vs_Gabon%2C_Alain_Giresse%2C_March_28_2009.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cf/Stade_de_Football_Prince_Moulay_Hassan_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "https://upload.wikimedia.org/wikipedia/commons/8/84/2023-24_Botola_trophy_-_Raja_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     ]
   }
 }
