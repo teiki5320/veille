@@ -1,8 +1,39 @@
 {
   "version": 3,
   "site": "keurfoot",
-  "genere_le": "2026-11-29T11:07:42.575Z",
+  "genere_le": "2026-11-29T17:07:27.407Z",
   "actus": [
+    {
+      "id": "4c20488557fe52b0e676bb6da26060773d5295d1",
+      "titre": "CAN 2027 : au Kenya, la fédération songerait à se séparer de Benni McCarthy",
+      "resume": "À sept mois de la CAN 2027, que le Kenya co-organise, la presse locale affirme que la fédération cherche à rompre avec son sélectionneur sud-africain Benni McCarthy, après une réponse jugée méprisante à ses détracteurs. Un départ à l'amiable serait privilégié.",
+      "theme": "foot",
+      "pays": [
+        "KE"
+      ],
+      "competition": "CAN 2027",
+      "source_nom": "Afrik-Foot",
+      "source_url": "https://www.afrik-foot.com/can-2027-un-pays-hote-bientot-sans-entraineur",
+      "publie_le": "2026-11-29T11:56:00.000Z",
+      "collecte_le": "2026-11-29T17:07:27.407Z",
+      "langue": "fr",
+      "slug": "can-2027-au-kenya-la-federation-songerait-se-separer-de-benni-mccarthy-4c2048",
+      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/4c20488557fe52b0e676bb6da26060773d5295d1.json",
+      "lecture_min": 2,
+      "image": {
+        "url": "https://teiki5320.github.io/veille/images/keurfoot/4c20488557fe52b0e676bb6da26060773d5295d1.webp",
+        "source": "wikimedia",
+        "credit": "East Ham Bull",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:BenniMcCarthy.jpg",
+        "alt": "Benni McCarthy, sélectionneur du Kenya",
+        "mots_cles": [
+          "Benni McCarthy"
+        ],
+        "largeur": 1600,
+        "hauteur": 900
+      }
+    },
     {
       "id": "224bff3c126b7cf20ab43f1b23fa6d097daaa9e5",
       "titre": "CAN de beach soccer à Saly : le Sénégal bat le Ghana, le Mozambique bat l'Ouganda",
@@ -2034,43 +2065,6 @@
         "alt": "Nicolas Jackson, attaquant international sénégalais",
         "mots_cles": [
           "Nicolas Jackson"
-        ],
-        "largeur": 1600,
-        "hauteur": 900
-      }
-    },
-    {
-      "id": "135fc1c0c42619976f6be0e13d1f1a1041356468",
-      "titre": "Éli Junior Kroupi appelé chez les Bleus : la Côte d'Ivoire voit s'éloigner un espoir",
-      "resume": "L'attaquant de Bournemouth, 20 ans, dont le père est ivoirien, reçoit sa première convocation en équipe de France A pour remplacer Marcus Thuram, blessé. Le joueur avait déjà dit viser les Bleus, une mauvaise nouvelle pour les Éléphants qui pouvaient encore le sélectionner.",
-      "theme": "foot",
-      "pays": [
-        "CI",
-        "FR"
-      ],
-      "competition": "Ligue des nations",
-      "source_nom": "Africa Top Sports",
-      "source_url": "https://africatopsports.com/afrique-football/cote-divoire-eli-junior-kroupi-se-rapproche-des-bleus-un-espoir-seloigne-pour-les-elephants/",
-      "autres_sources": [
-        "https://www.footmercato.net/a8114919434780120469-equipe-de-france-le-trafic-londonien-retarde-larrivee-deli-junior-kroupi-a-clairefontaine",
-        "https://www.footmercato.net/a5181727402673009133-arsenal-revient-a-lattaque-pour-vinicius-jr-la-presse-semballe-pour-eli-junior-kroupi",
-        "https://www.lequipe.fr/Football/Article/La-premiere-selection-d-eli-junior-kroupi-en-equipe-de-france-suite-logique-d-une-ascension-qui-suscite-des-convoitises/1742885"
-      ],
-      "publie_le": "2026-11-11T10:30:36.000Z",
-      "collecte_le": "2026-11-11T11:18:14.360Z",
-      "langue": "fr",
-      "slug": "eli-junior-kroupi-appele-chez-les-bleus-la-cote-ivoire-voit-eloigner-135fc1",
-      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/135fc1c0c42619976f6be0e13d1f1a1041356468.json",
-      "lecture_min": 1,
-      "image": {
-        "url": "https://teiki5320.github.io/veille/images/keurfoot/135fc1c0c42619976f6be0e13d1f1a1041356468.webp",
-        "source": "wikimedia",
-        "credit": "Timmy96",
-        "licence": "CC0",
-        "page": "https://commons.wikimedia.org/wiki/File:Eli_Junior_Kroupi_and_Peter_Bankes_27122025_(1).jpg",
-        "alt": "L'attaquant Éli Junior Kroupi sous le maillot de son club",
-        "mots_cles": [
-          "Eli Junior Kroupi"
         ],
         "largeur": 1600,
         "hauteur": 900

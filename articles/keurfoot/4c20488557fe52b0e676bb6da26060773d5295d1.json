@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "site": "keurfoot",
+  "id": "4c20488557fe52b0e676bb6da26060773d5295d1",
+  "slug": "can-2027-au-kenya-la-federation-songerait-se-separer-de-benni-mccarthy-4c2048",
+  "titre": "CAN 2027 : au Kenya, la fédération songerait à se séparer de Benni McCarthy",
+  "chapo": "Le Kenya, l'un des trois pays hôtes de la CAN 2027, pourrait changer de sélectionneur à quelques mois du tournoi. Selon la presse kényane, sa fédération envisage de se passer de Benni McCarthy.",
+  "blocs": [
+    {
+      "intertitre": null,
+      "paragraphes": [
+        "D'après plusieurs médias kényans, la Fédération kényane de football (FKF) aurait entrepris de se séparer de Benni McCarthy, ancien attaquant sud-africain. Ces informations restent des rumeurs de presse : aucune annonce officielle n'a été faite.",
+        "L'instance préférerait un départ négocié, afin de ne pas risquer un litige porté devant la FIFA. McCarthy a pris la tête des Harambee Stars en mars 2025 et son contrat court au-delà de la phase finale du tournoi."
+      ]
+    },
+    {
+      "intertitre": "Une déclaration qui fait polémique",
+      "paragraphes": [
+        "Tout part d'une conférence de presse tenue après la défaite du Kenya contre l'Afrique du Sud, un match très contesté. Interrogé sur les critiques, le technicien a expliqué qu'il dormait sereinement et qu'il n'avait aucune crainte de manquer d'eau chaude, contrairement à un internaute qui écrirait depuis son téléphone sans avoir mangé depuis des jours.",
+        "Dite sur le ton de l'humour, la phrase a été perçue par une partie de l'opinion comme du dédain envers les supporters les plus modestes. La FKF, elle non plus, n'aurait pas goûté ce discours."
+      ]
+    },
+    {
+      "intertitre": "Un pays hôte sous pression",
+      "paragraphes": [
+        "Le Kenya organise la compétition avec la Tanzanie et l'Ouganda. Qualifié d'office comme coorganisateur, il joue néanmoins les éliminatoires, qui servent de test avant le tournoi. Le sélectionneur avait lui-même reconnu que gagner le trophée serait impossible pour son pays.",
+        "Le Sud-Africain garde pourtant des défenseurs. Ancien joueur de Porto, il a travaillé dans l'encadrement de Manchester United entre 2022 et 2024, aux côtés du Néerlandais Erik ten Hag, et certains supporters le jugent le meilleur choix disponible. Plusieurs réclament aussi que les sommes qui lui seraient dues soient réglées."
+      ]
+    },
+    {
+      "intertitre": "Sept mois avant le coup d'envoi",
+      "paragraphes": [
+        "Le pays aurait intérêt à aborder l'échéance dans un climat apaisé. Un changement d'entraîneur à ce stade obligerait un nouveau technicien à préparer une équipe peu armée pour viser loin, devant son public."
+      ]
+    }
+  ],
+  "mots": 335,
+  "lecture_min": 2,
+  "theme": "foot",
+  "pays": [
+    "KE"
+  ],
+  "competition": "CAN 2027",
+  "source_nom": "Afrik-Foot",
+  "source_url": "https://www.afrik-foot.com/can-2027-un-pays-hote-bientot-sans-entraineur",
+  "publie_le": "2026-11-29T11:56:00.000Z",
+  "redige_le": "2026-11-29T17:07:27.407Z",
+  "image": {
+    "url": "https://teiki5320.github.io/veille/images/keurfoot/4c20488557fe52b0e676bb6da26060773d5295d1.webp",
+    "source": "wikimedia",
+    "credit": "East Ham Bull",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BenniMcCarthy.jpg",
+    "alt": "Benni McCarthy, sélectionneur du Kenya",
+    "mots_cles": [
+      "Benni McCarthy"
+    ],
+    "largeur": 1600,
+    "hauteur": 900
+  }
+}

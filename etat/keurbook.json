@@ -1,29 +1,5 @@
 {
   "deja_vus": {
-    "7f180ee2b44acfcb05c38202db5de6686609856b": "2026-11-19T11:21:30.260Z",
-    "849a4875b41fc95b59df4c32548c0ca03fcba4fc": "2026-11-19T11:21:30.260Z",
-    "23100248cbaaa657bcd2269af0aa6189a110892d": "2026-11-19T11:21:30.260Z",
-    "3327af3f37541c7c0b3110a0d0628e104ed11d03": "2026-11-19T11:21:30.260Z",
-    "8445f5643b89f06eba1c541b3da9a3044faaebed": "2026-11-19T11:21:30.260Z",
-    "a2598f0dda3ea911fc5d5d77959bb009aeb8505c": "2026-11-19T11:21:30.260Z",
-    "52b9d1d253b63ce36604bfac5b458a35c61d9a63": "2026-11-19T11:21:30.260Z",
-    "51e4adaee5f0d6962cdd01b5c9c4f1d88a64ab16": "2026-11-19T11:21:30.260Z",
-    "8b4a0018a8ef7bf2e5baf1b935dfea5c3a6b4504": "2026-11-19T11:21:30.260Z",
-    "4a98ab753e7b12efec82f83b9d1f77d3f357633b": "2026-11-19T11:21:30.260Z",
-    "a02bb9f163532b9e2dd56f8620be4edded44fd53": "2026-11-19T11:21:30.260Z",
-    "a88afbf282fb1642f65008371077a3f3d22621fb": "2026-11-19T11:21:30.260Z",
-    "3c37cb276ebfdca71ce0632bf8bacfc0c63b8acd": "2026-11-19T11:21:30.260Z",
-    "25eb8f310149597119c567ab8d63c3e6039f9a8f": "2026-11-19T11:21:30.260Z",
-    "f61588eae33832a761d4e6d86c2789be02137d03": "2026-11-19T11:21:30.260Z",
-    "ddc0222a29dcc75cbc0dfde9b3e5e36456d92124": "2026-11-19T11:21:30.260Z",
-    "d228010a7991347b90ba06fd5fab6ae2ccc9bd67": "2026-11-19T11:21:30.260Z",
-    "fe44318b0dd86f01779a646272f9b562ea8a36de": "2026-11-19T11:21:30.260Z",
-    "0636c49120577d1ad1010ec822af1b2f7b7f08f1": "2026-11-19T11:21:30.260Z",
-    "9eba10689b73969f04f4542482abbebc3b8d988e": "2026-11-19T11:21:30.260Z",
-    "1f3b32e10b59131e1fb94be89759a8bf482005e0": "2026-11-19T11:21:30.260Z",
-    "6c687fa9feeb12c860388f757d17991689484018": "2026-11-19T11:21:30.260Z",
-    "54f457a0baa49dd466e5a45f0f9cc63ebaed67cf": "2026-11-19T11:21:30.260Z",
-    "1972964383697c4a6a8921ef95b609a0a05c2acd": "2026-11-19T11:21:30.260Z",
     "ca2ac7f6f0f03b5a2be1301c5b28f8d688ac9e54": "2026-11-19T18:17:13.287Z",
     "3eab3ccb453e56d30a3f76df39e31bb591c96f98": "2026-11-19T18:17:13.287Z",
     "0cb74e3122c9db9ab231906edf9fbad7f23fedfa": "2026-11-19T18:17:13.287Z",
@@ -555,7 +531,12 @@
     "cab00a0104773dc72c7683639d95caa49cb41f28": "2026-11-29T11:06:39.460Z",
     "5201793532626f5f85abb68025cbfd4e3801112f": "2026-11-29T11:06:39.460Z",
     "1d213f9cc7ab3f573c827af52d9f4bb759ed8270": "2026-11-29T11:06:39.460Z",
-    "c7c919d966422475bd595f957cd9152bbd426117": "2026-11-29T11:06:39.460Z"
+    "c7c919d966422475bd595f957cd9152bbd426117": "2026-11-29T11:06:39.460Z",
+    "d921a5effb5e7a028bbf9b3e2afed81543ad0bd2": "2026-11-29T17:07:27.372Z",
+    "3c2e8c127257cd758b0b61c29ec72d5e9b42bf50": "2026-11-29T17:07:27.372Z",
+    "474cf71e47088ae1bbf5c1085fb7139eb8fc5496": "2026-11-29T17:07:27.372Z",
+    "cf4a9fc2807b648fc31da5478c8d3acf7174a06b": "2026-11-29T17:07:27.372Z",
+    "e5727aead705ecae8391f6118231d9701d2493ff": "2026-11-29T17:07:27.372Z"
   },
   "flux": {
     "https://africultures.com/feed/": {
@@ -568,65 +549,65 @@
     "https://www.jeuneafrique.com/rubriques/culture/feed/": {
       "nom": "Jeune Afrique",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 3
+      "articles": 1
     },
     "https://www.rfi.fr/fr/culture/rss": {
       "nom": "RFI",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 4
+      "articles": 0
     },
     "https://www.france24.com/fr/culture/rss": {
       "nom": "France 24",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 1
+      "articles": 0
     },
     "https://www.lemonde.fr/afrique/rss_full.xml": {
       "nom": "Le Monde",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 2
+      "articles": 0
     },
     "https://www.seneplus.com/rss.xml": {
       "nom": "SenePlus",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 7
+      "articles": 3
     },
     "https://www.livreshebdo.fr/rss.xml": {
       "nom": "Livres Hebdo",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 1
+      "articles": 0
     },
     "https://www.lemonde.fr/livres/rss_full.xml": {
       "nom": "Le Monde",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 3
+      "articles": 1
     },
     "https://www.actuabd.com/spip.php?page=backend": {
       "nom": "ActuaBD",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 1
+      "articles": 0
     },
     "https://www.bdzoom.com/feed/": {
       "nom": "BDZoom",
       "erreurs": 0,
-      "dernier_succes": "2026-11-29T11:04:25.284Z",
+      "dernier_succes": "2026-11-29T17:05:51.875Z",
       "derniere_erreur": null,
-      "articles": 1
+      "articles": 0
     }
   },
   "images_recentes": [
