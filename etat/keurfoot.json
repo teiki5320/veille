@@ -2744,6 +2744,10 @@
   },
   "images_recentes": [
     {
+      "id": "224bff3c126b7cf20ab43f1b23fa6d097daaa9e5",
+      "origine": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Senegal_Beach_Soccer_Team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
       "id": "15da5da81a720561b96653e1ef54979535eaac5f",
       "origine": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Abdallah_Sima_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
@@ -2818,15 +2822,10 @@
     {
       "id": "75dfe92e68eca2d057acb10fbf9036b1f1273570",
       "origine": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Gianni_Infantino_%282020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-    },
-    {
-      "id": "fee3d4d071210c3f9ff46a84fadcebeac0d17885",
-      "origine": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%C3%89douard_Mendy_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "origines": {
     "135fc1c0c42619976f6be0e13d1f1a1041356468": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Eli_Junior_Kroupi_and_Peter_Bankes_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "d3f660b9bd97fe53583bb9109dc680549409abfe": "https://upload.wikimedia.org/wikipedia/commons/6/67/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "4a75644da099bab551155aa6e3e4e62ef44246c5": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nicolas_Jackson_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "ff8da6d80af7123752aadcc9200767e046f0e00d": "https://upload.wikimedia.org/wikipedia/commons/6/65/Somhlolo_National_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "6058bf941a3b651c135faeaff078809e6d2ab969": "carte:keurfoot:6058bf941a3b651c135faeaff078809e6d2ab969",
@@ -2884,7 +2883,8 @@
     "943b380ba30f3a9885337b486fbe02b1de783011": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%D8%B7%D9%82%D9%85_%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2_%D9%85%D9%88%D8%B3%D9%85%D9%8A_2021-22%2B2022-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "ce6b1bb3bde38aa95f988311fd2b4d0cd70df90f": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sammuel_Eto%27o_Fils_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "15da5da81a720561b96653e1ef54979535eaac5f": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Abdallah_Sima_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pyramids_vs_RS_Berkane_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pyramids_vs_RS_Berkane_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "224bff3c126b7cf20ab43f1b23fa6d097daaa9e5": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Senegal_Beach_Soccer_Team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "refusees": {
     "41f717fd71426f081e91936449134cb8e233274d": [

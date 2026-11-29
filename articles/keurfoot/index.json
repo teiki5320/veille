@@ -1,8 +1,16 @@
 {
   "version": 1,
   "site": "keurfoot",
-  "genere_le": "2026-11-29T11:06:42.814Z",
+  "genere_le": "2026-11-29T11:06:51.527Z",
   "articles": [
+    {
+      "id": "224bff3c126b7cf20ab43f1b23fa6d097daaa9e5",
+      "slug": "can-de-beach-soccer-saly-le-senegal-bat-le-ghana-le-mozambique-bat-224bff",
+      "titre": "CAN de beach soccer à Saly : le Sénégal bat le Ghana, le Mozambique bat l'Ouganda",
+      "publie_le": "2026-11-29T09:54:38.000Z",
+      "redige_le": "2026-11-29T11:06:50.842Z",
+      "url": "https://teiki5320.github.io/veille/articles/keurfoot/224bff3c126b7cf20ab43f1b23fa6d097daaa9e5.json"
+    },
     {
       "id": "15da5da81a720561b96653e1ef54979535eaac5f",
       "slug": "ligue-1-le-senegalais-abdallah-sima-claque-cinq-buts-et-relance-lens-15da5d",

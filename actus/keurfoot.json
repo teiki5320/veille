@@ -1,8 +1,44 @@
 {
   "version": 3,
   "site": "keurfoot",
-  "genere_le": "2026-11-29T11:06:39.498Z",
+  "genere_le": "2026-11-29T11:06:50.842Z",
   "actus": [
+    {
+      "id": "224bff3c126b7cf20ab43f1b23fa6d097daaa9e5",
+      "titre": "CAN de beach soccer à Saly : le Sénégal bat le Ghana, le Mozambique bat l'Ouganda",
+      "resume": "À Saly, le tournoi continental de beach soccer a commencé : victoire sénégalaise sur le Ghana (4-2) et succès du Mozambique contre l'Ouganda (4-3). Les deux équipes en finale iront au Mondial 2027.",
+      "theme": "foot",
+      "pays": [
+        "SN"
+      ],
+      "competition": "CAN de beach soccer",
+      "source_nom": "Senego",
+      "source_url": "https://senego.com/senegal-tenant-du-titre-quatre-joueurs-du-groupe-a-a-suivre-a-la-can-de-beach-soccer_2029286.html",
+      "autres_sources": [
+        "https://senego.com/la-mauritanie-et-langola-se-retrouvent-pour-leur-entree-dans-la-can-de-beach-soccer_2029279.html",
+        "https://senego.com/le-mozambique-bat-louganda-4-3-et-prend-provisoirement-la-tete-du-groupe-a_2029281.html",
+        "https://wiwsport.com/2026/11/29/can-beach-soccer-2026-ngalla-sylla-appelle-les-lions-a-garder-les-pieds-sur-terre-lobjectif-est-loin-detre-atteint/"
+      ],
+      "publie_le": "2026-11-29T09:54:38.000Z",
+      "collecte_le": "2026-11-29T11:06:50.842Z",
+      "langue": "fr",
+      "slug": "can-de-beach-soccer-saly-le-senegal-bat-le-ghana-le-mozambique-bat-224bff",
+      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/224bff3c126b7cf20ab43f1b23fa6d097daaa9e5.json",
+      "lecture_min": 1,
+      "image": {
+        "url": "https://teiki5320.github.io/veille/images/keurfoot/224bff3c126b7cf20ab43f1b23fa6d097daaa9e5.webp",
+        "source": "wikimedia",
+        "credit": "RavenFox94",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Senegal_Beach_Soccer_Team.jpg",
+        "alt": "Un match de beach soccer sur le sable.",
+        "mots_cles": [
+          "Beach soccer Sénégal"
+        ],
+        "largeur": 1600,
+        "hauteur": 900
+      }
+    },
     {
       "id": "15da5da81a720561b96653e1ef54979535eaac5f",
       "titre": "Ligue 1 : le Sénégalais Abdallah Sima claque cinq buts et relance Lens à Angers",
@@ -2035,40 +2071,6 @@
         "alt": "L'attaquant Éli Junior Kroupi sous le maillot de son club",
         "mots_cles": [
           "Eli Junior Kroupi"
-        ],
-        "largeur": 1600,
-        "hauteur": 900
-      }
-    },
-    {
-      "id": "d3f660b9bd97fe53583bb9109dc680549409abfe",
-      "titre": "Sénégal : Malang Sarr revient sur son Mondial manqué et sur son lien avec Vieira",
-      "resume": "Dans un entretien à Dsports, le défenseur de Neom SC reconnaît avoir mal vécu son absence de la dernière Coupe du monde, avant de tourner la page. Il présente son choix du Sénégal comme une affaire de cœur et raconte sa relation ancienne avec le sélectionneur Patrick Vieira.",
-      "theme": "foot",
-      "pays": [
-        "SN"
-      ],
-      "competition": "Éliminatoires CAN 2027",
-      "source_nom": "Senego",
-      "source_url": "https://senego.com/senegal-mondial-manque-choix-du-senegal-relation-avec-vieira-malang-sarr-se-confie_2022686.html",
-      "autres_sources": [
-        "https://senego.com/jai-beaucoup-travaille-jetais-decu-malang-sarr-revient-sur-sa-non-selection_2022685.html"
-      ],
-      "publie_le": "2026-11-11T10:17:50.000Z",
-      "collecte_le": "2026-11-11T11:18:14.360Z",
-      "langue": "fr",
-      "slug": "senegal-malang-sarr-revient-sur-son-mondial-manque-et-sur-son-lien-d3f660",
-      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/d3f660b9bd97fe53583bb9109dc680549409abfe.json",
-      "lecture_min": 1,
-      "image": {
-        "url": "https://teiki5320.github.io/veille/images/keurfoot/d3f660b9bd97fe53583bb9109dc680549409abfe.webp",
-        "source": "wikimedia",
-        "credit": "Voltmetro",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_018.jpg",
-        "alt": "Le défenseur sénégalais Malang Sarr",
-        "mots_cles": [
-          "Malang Sarr"
         ],
         "largeur": 1600,
         "hauteur": 900

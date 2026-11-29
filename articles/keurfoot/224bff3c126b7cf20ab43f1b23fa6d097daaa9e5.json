@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "site": "keurfoot",
+  "id": "224bff3c126b7cf20ab43f1b23fa6d097daaa9e5",
+  "slug": "can-de-beach-soccer-saly-le-senegal-bat-le-ghana-le-mozambique-bat-224bff",
+  "titre": "CAN de beach soccer à Saly : le Sénégal bat le Ghana, le Mozambique bat l'Ouganda",
+  "chapo": "Le tournoi continental de beach soccer se joue à Saly jusqu'au 6 décembre. Pays organisateur et champion en titre, le Sénégal a débuté par un succès.",
+  "blocs": [
+    {
+      "intertitre": null,
+      "paragraphes": [
+        "La treizième édition de la Coupe d'Afrique des nations de beach soccer a débuté samedi 28 novembre à Saly, sur la Petite-Côte sénégalaise. Huit sélections y prennent part, et le tournoi se termine le 6 décembre.",
+        "Dans le groupe A, les Sénégalais ont dominé les Ghanéens (4-2) dès la première journée. Dimanche, les Mozambicains ont devancé les Ougandais (4-3) et occupent provisoirement la première place. Son numéro 10, Ramossete Alexandre Cumbe, a marqué à deux reprises."
+      ]
+    },
+    {
+      "intertitre": "Deux enjeux : le trophée et le Mondial",
+      "paragraphes": [
+        "Les Lions de la plage veulent un neuvième trophée africain, après huit sacres dont le plus récent date de 2024. Par ailleurs, la finale et son perdant ouvrent la porte du Mondial de la discipline en 2027.",
+        "Le 25 novembre, le technicien Oumar Ngalla Sylla avait retenu quinze joueurs. Après le succès sur le Ghana, il appelle ses troupes à garder la tête froide, rappelant que l'objectif final reste lointain."
+      ]
+    },
+    {
+      "intertitre": "Des joueurs à suivre dans le groupe A",
+      "paragraphes": [
+        "Parmi les profils mis en avant : le Sénégalais Ninou Diatta, distingué comme meilleur élément de la compétition disputée en Égypte en 2024, le capitaine mozambicain Nelson João Manuel, présent depuis la première participation des Mambas en 2021, l'Ougandais Baker Lukooya et le Ghanéen Alexander Adjei, auteur de onze buts en 2024."
+      ]
+    },
+    {
+      "intertitre": "Le groupe B s'ouvre dimanche",
+      "paragraphes": [
+        "Le groupe B rassemble la Mauritanie, l'Angola, le Maroc et le Malawi. Dimanche 29 novembre, la Mauritanie affronte l'Angola à 17 h : les Mourabitounes sont qualifiés après avoir éliminé la Côte d'Ivoire (9-7 sur l'ensemble des deux matchs), alors que l'Angola participe pour la première fois.",
+        "Les Marocains rencontrent ensuite le Malawi à 18 h 30. Les Lions de l'Atlas sont présents à chaque phase finale depuis 2015 et ont terminé troisièmes en 2021, 2022 et 2024."
+      ]
+    }
+  ],
+  "mots": 323,
+  "lecture_min": 1,
+  "theme": "foot",
+  "pays": [
+    "SN"
+  ],
+  "competition": "CAN de beach soccer",
+  "source_nom": "Senego",
+  "source_url": "https://senego.com/senegal-tenant-du-titre-quatre-joueurs-du-groupe-a-a-suivre-a-la-can-de-beach-soccer_2029286.html",
+  "autres_sources": [
+    "https://senego.com/la-mauritanie-et-langola-se-retrouvent-pour-leur-entree-dans-la-can-de-beach-soccer_2029279.html",
+    "https://senego.com/le-mozambique-bat-louganda-4-3-et-prend-provisoirement-la-tete-du-groupe-a_2029281.html",
+    "https://wiwsport.com/2026/11/29/can-beach-soccer-2026-ngalla-sylla-appelle-les-lions-a-garder-les-pieds-sur-terre-lobjectif-est-loin-detre-atteint/"
+  ],
+  "publie_le": "2026-11-29T09:54:38.000Z",
+  "redige_le": "2026-11-29T11:06:50.842Z",
+  "image": {
+    "url": "https://teiki5320.github.io/veille/images/keurfoot/224bff3c126b7cf20ab43f1b23fa6d097daaa9e5.webp",
+    "source": "wikimedia",
+    "credit": "RavenFox94",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Senegal_Beach_Soccer_Team.jpg",
+    "alt": "Un match de beach soccer sur le sable.",
+    "mots_cles": [
+      "Beach soccer Sénégal"
+    ],
+    "largeur": 1600,
+    "hauteur": 900
+  }
+}
