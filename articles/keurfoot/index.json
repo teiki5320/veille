@@ -1,8 +1,24 @@
 {
   "version": 1,
   "site": "keurfoot",
-  "genere_le": "2026-11-28T17:07:21.382Z",
+  "genere_le": "2026-11-29T11:06:42.814Z",
   "articles": [
+    {
+      "id": "15da5da81a720561b96653e1ef54979535eaac5f",
+      "slug": "ligue-1-le-senegalais-abdallah-sima-claque-cinq-buts-et-relance-lens-15da5d",
+      "titre": "Ligue 1 : le Sénégalais Abdallah Sima claque cinq buts et relance Lens à Angers",
+      "publie_le": "2026-11-29T02:13:58.000Z",
+      "redige_le": "2026-11-29T11:06:39.498Z",
+      "url": "https://teiki5320.github.io/veille/articles/keurfoot/15da5da81a720561b96653e1ef54979535eaac5f.json"
+    },
+    {
+      "id": "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9",
+      "slug": "coupes-africaines-berkane-et-as-far-emportent-le-raja-bloque-le-mas-32423d",
+      "titre": "Coupes africaines : Berkane et l'AS FAR l'emportent, le Raja bloqué, le MAS Fès battu",
+      "publie_le": "2026-11-28T22:30:05.000Z",
+      "redige_le": "2026-11-29T11:06:39.498Z",
+      "url": "https://teiki5320.github.io/veille/articles/keurfoot/32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9.json"
+    },
     {
       "id": "ce6b1bb3bde38aa95f988311fd2b4d0cd70df90f",
       "slug": "mondial-u17-le-cameroun-sort-sans-point-apres-trois-defaites-au-qatar-ce6b1b",

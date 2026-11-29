@@ -1,8 +1,79 @@
 {
   "version": 3,
   "site": "keurfoot",
-  "genere_le": "2026-11-28T17:07:17.667Z",
+  "genere_le": "2026-11-29T11:06:39.498Z",
   "actus": [
+    {
+      "id": "15da5da81a720561b96653e1ef54979535eaac5f",
+      "titre": "Ligue 1 : le Sénégalais Abdallah Sima claque cinq buts et relance Lens à Angers",
+      "resume": "Face à Angers, samedi, Lens s'est imposé 5-2 et l'avant-centre sénégalais a signé à lui seul les cinq buts de son équipe. Il devient le premier joueur à réussir un quintuplé en championnat de France depuis octobre 2014.",
+      "theme": "foot",
+      "pays": [
+        "SN",
+        "FR"
+      ],
+      "competition": "Ligue 1",
+      "source_nom": "Senego",
+      "source_url": "https://senego.com/abdallah-sima-dedie-son-quintuple-a-ses-coequipiers-apres-lens-angers_2029250.html",
+      "autres_sources": [
+        "https://africatopsports.com/afrique-du-sud/ligue-1-abdallah-sima-rejoint-le-cercle-tres-ferme-des-auteurs-de-quintuples/",
+        "https://wiwsport.com/2026/11/28/abdallah-sima-apres-son-quintuple-je-suis-content-davoir-fait-partie-de-lhistoire/",
+        "https://www.lequipe.fr/Football/Article/Le-jour-de-gloire-d-abdallah-sima-auteur-d-un-quintuple-historique-qui-relance-lens/1747078"
+      ],
+      "publie_le": "2026-11-29T02:13:58.000Z",
+      "collecte_le": "2026-11-29T11:06:39.498Z",
+      "langue": "fr",
+      "slug": "ligue-1-le-senegalais-abdallah-sima-claque-cinq-buts-et-relance-lens-15da5d",
+      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/15da5da81a720561b96653e1ef54979535eaac5f.json",
+      "lecture_min": 2,
+      "image": {
+        "url": "https://teiki5320.github.io/veille/images/keurfoot/15da5da81a720561b96653e1ef54979535eaac5f.webp",
+        "source": "wikimedia",
+        "credit": "Jim Easton",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Abdallah_Sima_2023.jpg",
+        "alt": "L'attaquant sénégalais Abdallah Sima, auteur de cinq buts avec le RC Lens à Angers.",
+        "mots_cles": [
+          "Abdallah Sima"
+        ],
+        "largeur": 1600,
+        "hauteur": 900
+      }
+    },
+    {
+      "id": "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9",
+      "titre": "Coupes africaines : Berkane et l'AS FAR l'emportent, le Raja bloqué, le MAS Fès battu",
+      "resume": "Les clubs marocains ont réalisé un bilan mitigé samedi lors de la première journée des phases de groupes des compétitions de la CAF : deux succès, un partage des points et un revers. Berkane s'est imposé 4-1, tandis que le MAS Fès a chuté 2-0 face à Pyramids.",
+      "theme": "foot",
+      "pays": [
+        "MA"
+      ],
+      "competition": "Ligue des champions CAF",
+      "source_nom": "Afrik-Foot",
+      "source_url": "https://www.afrik-foot.com/ligue-des-champions-coupe-caf-le-raja-cale-dentree-las-far-et-berkane-assurent-le-champion-du-maroc-battu",
+      "autres_sources": [
+        "https://africatopsports.com/caf/ligue-des-champions-caf/ligue-des-champions-caf-al-hilal-simba-sc-fc-nouadhibou-horoya-tout-le-programme-de-ce-dimanche/"
+      ],
+      "publie_le": "2026-11-28T22:30:05.000Z",
+      "collecte_le": "2026-11-29T11:06:39.498Z",
+      "langue": "fr",
+      "slug": "coupes-africaines-berkane-et-as-far-emportent-le-raja-bloque-le-mas-32423d",
+      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9.json",
+      "lecture_min": 1,
+      "image": {
+        "url": "https://teiki5320.github.io/veille/images/keurfoot/32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9.webp",
+        "source": "wikimedia",
+        "credit": "Paninigenie",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pyramids_vs_RS_Berkane_2020.png",
+        "alt": "Un stade de football marocain lors d'un match de clubs.",
+        "mots_cles": [
+          "RS Berkane"
+        ],
+        "largeur": 1600,
+        "hauteur": 900
+      }
+    },
     {
       "id": "ce6b1bb3bde38aa95f988311fd2b4d0cd70df90f",
       "titre": "Mondial U17 : le Cameroun sort sans point après trois défaites au Qatar",
@@ -1998,72 +2069,6 @@
         "alt": "Le défenseur sénégalais Malang Sarr",
         "mots_cles": [
           "Malang Sarr"
-        ],
-        "largeur": 1600,
-        "hauteur": 900
-      }
-    },
-    {
-      "id": "3251b0eb084839a82a7ed085a7148f866adb9eb0",
-      "titre": "Coupe de la CAF : le TAS rejette l'appel du Hafia FC, l'AS Douanes reste qualifiée",
-      "resume": "Le Tribunal arbitral du sport a débouté le club guinéen, qui réclamait une victoire après le forfait de l'AS Douanes de Mauritanie en septembre. Le club mauritanien affrontera le CR Belouizdad au dernier tour préliminaire. Le jugement sur l'ultime match continental entre Sénégalais et Marocains est toujours espéré pour fin novembre.",
-      "theme": "foot",
-      "pays": [
-        "MR",
-        "GN",
-        "DZ"
-      ],
-      "competition": "Coupe de la CAF",
-      "source_nom": "Afrik-Foot",
-      "source_url": "https://www.afrik-foot.com/en-attendant-senegal-maroc-le-tas-annonce-sa-decision-pour-lautre-dossier-caf",
-      "publie_le": "2026-11-10T10:13:38.000Z",
-      "collecte_le": "2026-11-10T11:17:02.251Z",
-      "langue": "fr",
-      "slug": "coupe-de-la-caf-le-tas-rejette-appel-du-hafia-fc-as-douanes-reste-3251b0",
-      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/3251b0eb084839a82a7ed085a7148f866adb9eb0.json",
-      "lecture_min": 2,
-      "image": {
-        "url": "https://teiki5320.github.io/veille/images/keurfoot/3251b0eb084839a82a7ed085a7148f866adb9eb0.webp",
-        "source": "wikimedia",
-        "credit": "Jeff Attaway from Abuja, Nigeria",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Over_conakry_(3326330162).jpg",
-        "alt": "Le Hafia FC, club de football de Conakry, en Guinée",
-        "mots_cles": [
-          "Stade du 28 Septembre"
-        ],
-        "largeur": 1600,
-        "hauteur": 900
-      }
-    },
-    {
-      "id": "24dfb8bc21c08560ea4a3e3c6afe844238dbc392",
-      "titre": "CAF Awards 2026 : la cérémonie aura lieu le 2 décembre au Nigeria, cinq jours plus tôt",
-      "resume": "La Confédération africaine de football a annoncé mardi que sa cérémonie annuelle aura lieu le mercredi 2 décembre au National Theatre de Lagos, et non plus le 7. Dix-huit trophées seront remis, dont celui de joueur africain de l'année, que le Marocain Achraf Hakimi défend face à trois Sénégalais.",
-      "theme": "foot",
-      "pays": [
-        "NG",
-        "SN",
-        "MA"
-      ],
-      "competition": "CAF Awards",
-      "source_nom": "Wiwsport",
-      "source_url": "https://wiwsport.com/2026/11/10/caf-awards-2026-la-ceremonie-finalement-avancee-au-2-decembre-a-lagos/",
-      "publie_le": "2026-11-10T09:32:40.000Z",
-      "collecte_le": "2026-11-10T11:17:02.251Z",
-      "langue": "fr",
-      "slug": "caf-awards-2026-la-ceremonie-aura-lieu-le-2-decembre-au-nigeria-cinq-24dfb8",
-      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/24dfb8bc21c08560ea4a3e3c6afe844238dbc392.json",
-      "lecture_min": 1,
-      "image": {
-        "url": "https://teiki5320.github.io/veille/images/keurfoot/24dfb8bc21c08560ea4a3e3c6afe844238dbc392.webp",
-        "source": "wikimedia",
-        "credit": "Maersk Line",
-        "licence": "CC BY-SA 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:The_National_Arts_Theatre_in_Lagos_(7099736099).jpg",
-        "alt": "Le National Theatre de Lagos, au Nigeria",
-        "mots_cles": [
-          "National Theatre Lagos"
         ],
         "largeur": 1600,
         "hauteur": 900

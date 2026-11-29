@@ -1,44 +1,5 @@
 {
   "deja_vus": {
-    "b7ec3a1293b35eab30d28294eacf317d9b715ec1": "2026-11-18T18:18:17.273Z",
-    "98944787c22bc21610d5ca85df34c69915645814": "2026-11-18T18:18:17.273Z",
-    "82e0fd7dd5c41d9d1f154813164e1c3ec722798a": "2026-11-18T18:18:17.273Z",
-    "9f7a572fce2a9070235fb9c0eace8ad2e5496d6b": "2026-11-18T18:18:17.273Z",
-    "5ebaa459837d81a53c4e38f63d34485c22490800": "2026-11-18T18:18:17.273Z",
-    "62c1ccabe43f61e935581a874f1d49ffc13475f3": "2026-11-18T18:18:17.273Z",
-    "0279c6db1af806c371ebfc4a1341cd76673a6242": "2026-11-18T18:18:17.273Z",
-    "47c0cb973ded0ba641657f2315f22950f16eb366": "2026-11-18T18:18:17.273Z",
-    "6a2126c6cfee22efe3c1053d807f6ec1bb859241": "2026-11-18T18:18:17.273Z",
-    "9bf220b4334ff7f7f580bfc680229f067e9c4adf": "2026-11-18T18:18:17.273Z",
-    "60bd3b0cc679d8af03ce1bbb0593d20103210545": "2026-11-18T18:18:17.273Z",
-    "0bc968b0f8952f8972e6f501842d4b3846f32146": "2026-11-18T18:18:17.273Z",
-    "c28c5cb13e1fee3bc72a340755e45a55e3b9f3df": "2026-11-18T18:18:17.273Z",
-    "efd4cf891ab68390d0a2f6048ef2551a035aded3": "2026-11-18T18:18:17.273Z",
-    "80d8a7ad8e216cdc2c64a7457a8d5e0b7555e02a": "2026-11-18T18:18:17.273Z",
-    "1d1c685d1865f7c23e9cf7874db90b4d215bdc51": "2026-11-18T18:18:17.273Z",
-    "f9b863b7b8f0d97458135634e1d413687ce642c2": "2026-11-18T18:18:17.273Z",
-    "e2de01b8899443fa7a3356e186e88572832d6542": "2026-11-18T18:18:17.273Z",
-    "9846a65dec28bf610e5abe9f89eeff8e21c6759b": "2026-11-18T18:18:17.273Z",
-    "90917f1994ee3e886015fc9233929bd12c8ad9a8": "2026-11-18T18:18:17.273Z",
-    "ce190dcb78f1b70b0d404c9ce89660646348343e": "2026-11-18T18:18:17.273Z",
-    "5759f7fd2928ef858c21e4b170526a4c7b4a0ea7": "2026-11-18T18:18:17.273Z",
-    "2fd73b153aaa88bcc6d03ac69570cf67ce87e7fa": "2026-11-18T18:18:17.273Z",
-    "b6e849d20ec2b95ab937b8998ef574ad17f8378b": "2026-11-18T18:18:17.273Z",
-    "6449dd782defb91e3de6bfd294bfdb696c26a947": "2026-11-18T18:18:17.273Z",
-    "a51f2ca662296eec7e40795297a1fd1c8fd11220": "2026-11-18T18:18:17.273Z",
-    "8d07fa821df04d14bedb11530795dd9ee10841f7": "2026-11-18T18:18:17.273Z",
-    "ce6cc003ef9547fa472516332eeef0b7215f11f0": "2026-11-18T18:18:17.273Z",
-    "6d4386307a81d803ab2d8cab1e17e5632d36aa00": "2026-11-18T18:18:17.273Z",
-    "acbd1ebae6568635888535e82c692c507d976408": "2026-11-18T18:18:17.273Z",
-    "41e39cc96fb5b0069dae59027c61bf73222ac447": "2026-11-18T18:18:17.273Z",
-    "f0a016d7b9989208094dc9366d2ac55e5ad4206e": "2026-11-18T18:18:17.273Z",
-    "31554c3f0b85a62163c663bcb67bccb2abdd5720": "2026-11-18T18:18:17.273Z",
-    "ea7de6ca52b77f213a49e1a67857f5fdb8ff8cfd": "2026-11-18T18:18:17.273Z",
-    "17b2d952fd06acdf8381ab2307cde7ae3b87df72": "2026-11-18T18:18:17.273Z",
-    "1746f773c3964315f87ee6a581c95d75c63ddaf7": "2026-11-18T18:18:17.273Z",
-    "e6fd83eb43df10744ccba519e6de025fb4cffe8b": "2026-11-18T18:18:17.273Z",
-    "c105c9f22e48402f64a50cd3d0369d305f026a01": "2026-11-18T18:18:17.273Z",
-    "2aa45ea829dc96c7effc6cef0f60b4a7a51ce9cb": "2026-11-18T18:18:17.273Z",
     "5a9f059db766414afce8c8df545154d45600610d": "2026-11-19T11:21:31.953Z",
     "842180912e4e074caa2d24b7401f16e6caf2af1b": "2026-11-19T11:21:31.953Z",
     "d98ee2325d666f6dcda41913eb95bedff36b5797": "2026-11-19T11:21:31.953Z",
@@ -707,57 +668,81 @@
     "82498e7703a71820ff336037579555c6599976f8": "2026-11-28T17:07:17.648Z",
     "65e8fc051485e5a98f711d17e7bfd3061ec397d2": "2026-11-28T17:07:17.648Z",
     "707c11767f9b89950674261bdc5b112e2f3b2b27": "2026-11-28T17:07:17.648Z",
-    "36c88360dc85516130dea1af5cb95da8bdfe377d": "2026-11-28T17:07:17.648Z"
+    "36c88360dc85516130dea1af5cb95da8bdfe377d": "2026-11-28T17:07:17.648Z",
+    "5b298d2c2599170ee99bc46a5e344473074e9894": "2026-11-29T11:06:39.475Z",
+    "a664ba25d3edb13087e7b9373d4be0fb7c041c2a": "2026-11-29T11:06:39.475Z",
+    "2571b6f2497dc90d4ce315ae3f72f5962161ec8d": "2026-11-29T11:06:39.475Z",
+    "4ae42f7791b76888f3578334022047895bbd1c79": "2026-11-29T11:06:39.475Z",
+    "4a4dab4285dff7f4cff7084595feff706ba0b366": "2026-11-29T11:06:39.475Z",
+    "a3ef3d94330d727794dd8e3b0da5a6c131c8244e": "2026-11-29T11:06:39.475Z",
+    "4ead1c1d39fb54a11319a00518ffe917d1f29eeb": "2026-11-29T11:06:39.475Z",
+    "837142653f50c3fb31a67b909b8716e1249fd81e": "2026-11-29T11:06:39.475Z",
+    "f7cecaed49aada4387bb1ce3614b89603294f3e0": "2026-11-29T11:06:39.475Z",
+    "2b55b09cb4e2582e6e97bc383b0f4a25b2b20a16": "2026-11-29T11:06:39.475Z",
+    "53219d092fe83287891d82bf2a6376def9d39305": "2026-11-29T11:06:39.475Z",
+    "5593e8ef8d1374b0e3af6bfcf19668f19d42e05e": "2026-11-29T11:06:39.475Z",
+    "de3d43f11637490928ac65f4e7b3b3dac7054778": "2026-11-29T11:06:39.475Z",
+    "ef2cb5ef845188b0f8643e716bc1fb36ce998558": "2026-11-29T11:06:39.475Z",
+    "6915a56f6f8392da7d87e2a6fd0deee0dfe81fb7": "2026-11-29T11:06:39.475Z",
+    "6cad113c270a1f818a0a78c4930380993bcaa0e5": "2026-11-29T11:06:39.475Z",
+    "e66758661476512cda5f1258afbf4b38374c7ba8": "2026-11-29T11:06:39.475Z",
+    "5264a490e89352bff6e6bc1345a299516a92f66f": "2026-11-29T11:06:39.475Z",
+    "8026a82afe3c7bdba9376701ef5a30a42197914e": "2026-11-29T11:06:39.475Z",
+    "2ba0ce0df4861e084283e2bd4583a23caf40fa66": "2026-11-29T11:06:39.475Z",
+    "74da967d1bd4c332aa27d759d02ccc7efb3bab21": "2026-11-29T11:06:39.475Z",
+    "c86df255ce9b2de02b0a20b7ede62ba7aed027c3": "2026-11-29T11:06:39.475Z",
+    "cab00a0104773dc72c7683639d95caa49cb41f28": "2026-11-29T11:06:39.475Z",
+    "cbcbf5576f1b65d8e0d50483e030b234ae4135a4": "2026-11-29T11:06:39.475Z"
   },
   "flux": {
     "https://www.admagazine.fr/feed/rss": {
       "nom": "AD Magazine",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 0
     },
     "https://ideat.fr/feed/": {
       "nom": "Ideat",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 1
     },
     "https://www.connaissancedesarts.com/feed/": {
       "nom": "Connaissance des Arts",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 4
+      "articles": 3
     },
     "https://www.beauxarts.com/feed/": {
       "nom": "Beaux Arts",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 1
+      "articles": 2
     },
     "https://www.lejournaldesarts.fr/rss.xml": {
       "nom": "Le Journal des Arts",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 0
+      "articles": 1
     },
     "https://www.lemonde.fr/arts/rss_full.xml": {
       "nom": "Le Monde",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 3
+      "articles": 1
     },
     "https://www.lemonde.fr/afrique/rss_full.xml": {
       "nom": "Le Monde",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 4
+      "articles": 2
     },
     "https://africultures.com/feed/": {
       "nom": "Africultures",
@@ -769,99 +754,99 @@
     "https://www.rfi.fr/fr/culture/rss": {
       "nom": "RFI",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 6
+      "articles": 4
     },
     "https://www.france24.com/fr/culture/rss": {
       "nom": "France 24",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 2
+      "articles": 1
     },
     "https://www.dezeen.com/feed/": {
       "nom": "Dezeen",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 5
+      "articles": 4
     },
     "https://www.designboom.com/feed/": {
       "nom": "Designboom",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 4
+      "articles": 1
     },
     "https://www.wallpaper.com/feeds/all": {
       "nom": "Wallpaper*",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 11
+      "articles": 3
     },
     "https://design-milk.com/feed/": {
       "nom": "Design Milk",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 1
     },
     "https://www.designindaba.com/rss.xml": {
       "nom": "Design Indaba",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 0
     },
     "https://maisonsdumaroc.com/feed": {
       "nom": "Maisons du Maroc",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 0
     },
     "https://visi.co.za/feed/": {
       "nom": "Visi",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 0
     },
     "https://artafricamagazine.org/feed/": {
       "nom": "Art Africa",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 0
     },
     "https://10and5.com/feed/": {
       "nom": "10and5",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
-      "articles": 1
+      "articles": 0
     },
     "https://www.bellanaija.com/category/style/feed/": {
       "nom": "BellaNaija",
       "erreurs": 0,
-      "dernier_succes": "2026-11-28T17:06:00.162Z",
+      "dernier_succes": "2026-11-29T11:04:36.771Z",
       "derniere_erreur": null,
       "articles": 0
     },
     "https://businessday.ng/category/life-arts/feed/": {
       "nom": "BusinessDay",
-      "erreurs": 5,
+      "erreurs": 7,
       "dernier_succes": "2026-11-26T11:04:39.169Z",
-      "derniere_erreur": "2026-11-28T17:06:00.162Z : format de flux inconnu",
+      "derniere_erreur": "2026-11-29T11:04:36.771Z : format de flux inconnu",
       "articles": 0
     },
     "https://afrocosmopolitan.com/feed": {
       "nom": "Afrocosmopolitan",
-      "erreurs": 6,
+      "erreurs": 8,
       "dernier_succes": "2026-11-25T17:04:44.518Z",
-      "derniere_erreur": "2026-11-28T17:06:00.162Z : format de flux inconnu",
+      "derniere_erreur": "2026-11-29T11:04:36.771Z : format de flux inconnu",
       "articles": 0
     }
   },

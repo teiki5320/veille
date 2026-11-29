@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "site": "keurfoot",
+  "id": "32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9",
+  "slug": "coupes-africaines-berkane-et-as-far-emportent-le-raja-bloque-le-mas-32423d",
+  "titre": "Coupes africaines : Berkane et l'AS FAR l'emportent, le Raja bloqué, le MAS Fès battu",
+  "chapo": "Entrée en lice des clubs marocains en phase de groupes : Berkane et l'AS FAR ont gagné, le Raja a fait match nul, le MAS Fès s'est incliné au Caire.",
+  "blocs": [
+    {
+      "intertitre": null,
+      "paragraphes": [
+        "La première journée des phases de groupes des deux coupes continentales de la CAF s'est ouverte samedi. Pour les représentants du Maroc, le bilan est contrasté, mais plutôt favorable : deux succès, un partage des points et un revers.",
+        "Côté Ligue des champions, le tenant du titre marocain, le MAS Fès, a cédé 2-0 au Caire, sur la pelouse de Pyramids, lauréat de l'édition 2025."
+      ]
+    },
+    {
+      "intertitre": "Lamlioui en feu à Berkane",
+      "paragraphes": [
+        "Dans le même temps, la RS Berkane a nettement dominé la Colombe Sportive du Sud, club camerounais, sur le score de 4 à 1 chez lui. L'attaquant Oussama Lamlioui a réussi un triplé, aux 20e, 75e et 77e minutes. Hamza Raji a ajouté un quatrième but à la 71e.",
+        "Le parcours de Berkane se poursuivra lors de la deuxième journée par un déplacement chez les Orlando Pirates. Le MAS Fès, lui, recevra les Soudanais d'Al Hilal Omdurman."
+      ]
+    },
+    {
+      "intertitre": "En Coupe de la CAF, un succès et un nul",
+      "paragraphes": [
+        "À Rabat, les Militaires de l'AS FAR ont battu Durban City 3-1. Ahmed Hammoudan a trouvé le chemin des filets à deux reprises avant la pause, puis Marouane Louadni a assuré la victoire en fin de match.",
+        "À Casablanca, le Raja n'a pas trouvé la faille contre l'ASKO Kara, venue du Togo : 0-0 au stade Mohammed V, devant ses supporters."
+      ]
+    },
+    {
+      "intertitre": "Ce qui attend les clubs ensuite",
+      "paragraphes": [
+        "Les deux formations casablancaises et rabatoises vont maintenant voyager. Le Raja se rendra chez le club angolais 1º de Agosto, et l'AS FAR chez Al Ahly Tripoli.",
+        "D'autres rencontres de cette première journée se disputent dimanche, avec notamment le Simba SC, Al Hilal, le FC Nouadhibou et Horoya en Ligue des champions."
+      ]
+    }
+  ],
+  "mots": 306,
+  "lecture_min": 1,
+  "theme": "foot",
+  "pays": [
+    "MA"
+  ],
+  "competition": "Ligue des champions CAF",
+  "source_nom": "Afrik-Foot",
+  "source_url": "https://www.afrik-foot.com/ligue-des-champions-coupe-caf-le-raja-cale-dentree-las-far-et-berkane-assurent-le-champion-du-maroc-battu",
+  "autres_sources": [
+    "https://africatopsports.com/caf/ligue-des-champions-caf/ligue-des-champions-caf-al-hilal-simba-sc-fc-nouadhibou-horoya-tout-le-programme-de-ce-dimanche/"
+  ],
+  "publie_le": "2026-11-28T22:30:05.000Z",
+  "redige_le": "2026-11-29T11:06:39.498Z",
+  "image": {
+    "url": "https://teiki5320.github.io/veille/images/keurfoot/32423d211b7aeea3c882d48a7b3bfa23e3d0a5e9.webp",
+    "source": "wikimedia",
+    "credit": "Paninigenie",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramids_vs_RS_Berkane_2020.png",
+    "alt": "Un stade de football marocain lors d'un match de clubs.",
+    "mots_cles": [
+      "RS Berkane"
+    ],
+    "largeur": 1600,
+    "hauteur": 900
+  }
+}
