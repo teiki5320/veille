@@ -1,8 +1,70 @@
 {
   "version": 3,
   "site": "keurfoot",
-  "genere_le": "2026-11-29T17:07:27.407Z",
+  "genere_le": "2026-11-30T05:08:05.949Z",
   "actus": [
+    {
+      "id": "98760f44d36dab4c75ffaab0aa2944c39d793e20",
+      "titre": "Coupe de la CAF : Al Ahly corrige Primeiro de Agosto (4-0) pour lancer les poules",
+      "resume": "Début des poules de la deuxième compétition continentale : Al Ahly a gagné 4-0, l'AS FAR, Maniema, l'USM Alger et le CS Sfaxien ont aussi vaincu, alors que le Raja a été accroché sans but.",
+      "theme": "foot",
+      "pays": [
+        "EG"
+      ],
+      "competition": "Coupe de la CAF",
+      "source_nom": "Africa Top Sports",
+      "source_url": "https://africatopsports.com/football/coupe-caf-tous-les-resultats-de-la-1re-journee-de-la-phase-de-groupes/",
+      "publie_le": "2026-11-29T22:24:39.000Z",
+      "collecte_le": "2026-11-30T05:08:05.949Z",
+      "langue": "fr",
+      "slug": "coupe-de-la-caf-al-ahly-corrige-primeiro-de-agosto-4-0-pour-lancer-les-98760f",
+      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/98760f44d36dab4c75ffaab0aa2944c39d793e20.json",
+      "lecture_min": 1,
+      "image": {
+        "url": "https://teiki5320.github.io/veille/images/keurfoot/98760f44d36dab4c75ffaab0aa2944c39d793e20.webp",
+        "source": "wikimedia",
+        "credit": "Crosskimo",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Al_Ahly_WE_stadium.jpg",
+        "alt": "Des joueurs d'Al Ahly lors d'un match",
+        "mots_cles": [
+          "Al Ahly SC"
+        ],
+        "largeur": 1600,
+        "hauteur": 900
+      }
+    },
+    {
+      "id": "bce560476b1b5beaf3e854cdc88db80f69cece09",
+      "titre": "Ligue des champions CAF : l'Espérance, le Zamalek et Pyramids réussissent leur entrée",
+      "resume": "Le coup d'envoi des poules a souri à plusieurs ténors : l'Espérance de Tunis a gagné 3-0, Berkane 4-1, Pyramids 2-0. Simba et Orlando Pirates ont fait match nul (2-2), tout comme Horoya et Al-Hilal (0-0).",
+      "theme": "foot",
+      "pays": [
+        "TN"
+      ],
+      "competition": "Ligue des champions CAF",
+      "source_nom": "Africa Top Sports",
+      "source_url": "https://africatopsports.com/football/ligue-des-champions-caf-tous-les-resultats-journee/",
+      "publie_le": "2026-11-29T22:16:07.000Z",
+      "collecte_le": "2026-11-30T05:08:05.949Z",
+      "langue": "fr",
+      "slug": "ligue-des-champions-caf-esperance-le-zamalek-et-pyramids-reussissent-bce560",
+      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/bce560476b1b5beaf3e854cdc88db80f69cece09.json",
+      "lecture_min": 1,
+      "image": {
+        "url": "https://teiki5320.github.io/veille/images/keurfoot/bce560476b1b5beaf3e854cdc88db80f69cece09.webp",
+        "source": "wikimedia",
+        "credit": "Credits to Mourad Ben Abdallah / Wikimedia Commons",
+        "licence": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Esperance_Tunis_Building.JPG",
+        "alt": "Des joueurs de l'Espérance sportive de Tunis lors d'un match",
+        "mots_cles": [
+          "Espérance sportive de Tunis"
+        ],
+        "largeur": 1600,
+        "hauteur": 900
+      }
+    },
     {
       "id": "4c20488557fe52b0e676bb6da26060773d5295d1",
       "titre": "CAN 2027 : au Kenya, la fédération songerait à se séparer de Benni McCarthy",
@@ -1990,81 +2052,6 @@
         "alt": "Les joueuses de Mamelodi Sundowns, club sud-africain de football féminin",
         "mots_cles": [
           "Mamelodi Sundowns Ladies"
-        ],
-        "largeur": 1600,
-        "hauteur": 900
-      }
-    },
-    {
-      "id": "ff8da6d80af7123752aadcc9200767e046f0e00d",
-      "titre": "CAN U23 : l'Algérie et la Côte d'Ivoire battues, le Mali en patron, le Sénégal fait nul",
-      "resume": "Lors des matchs aller du deuxième tour qualificatif, l'Algérie a perdu 2-1 en Eswatini et la Côte d'Ivoire 2-1 au Kenya. Le Mali s'est imposé 3-0 au Zimbabwe, tandis que le Sénégal a fait 0-0 au Soudan du Sud. Les retours se jouent les 16 et 17 novembre.",
-      "theme": "foot",
-      "pays": [
-        "DZ",
-        "CI",
-        "ML",
-        "SN"
-      ],
-      "competition": "Éliminatoires CAN U23",
-      "source_nom": "Afrik-Foot",
-      "source_url": "https://www.afrik-foot.com/can-u23-lalgerie-renversee-la-cote-divoire-dominee-le-mali-senvole-le-senegal-indemne",
-      "autres_sources": [
-        "https://africatopsports.com/football/elim-can-u23-la-cote-divoire-perd-face-au-kenya-le-senegal-accroche-par-le-soudan-du-sud-le-mali-etrille-en-deplacement-le-zimbabwe/",
-        "https://africatopsports.com/afrique-football/elim-can-u23-lalgerie-renversee-par-leswatini-pour-son-entree-en-lice/",
-        "https://wiwsport.com/2026/11/11/eliminatoires-can-u23-2027-le-senegal-accroche-par-le-soudan-du-sud-a-juba-0-0/",
-        "https://senego.com/eliminatoires-can-u23-2027-accroches-a-juba-0-0-les-lionceaux-devront-faire-la-difference-a-dakar-video_2022783.html"
-      ],
-      "publie_le": "2026-11-11T16:16:15.000Z",
-      "collecte_le": "2026-11-12T04:17:15.586Z",
-      "langue": "fr",
-      "slug": "can-u23-algerie-et-la-cote-ivoire-battues-le-mali-en-patron-le-senegal-ff8da6",
-      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/ff8da6d80af7123752aadcc9200767e046f0e00d.json",
-      "lecture_min": 1,
-      "image": {
-        "url": "https://teiki5320.github.io/veille/images/keurfoot/ff8da6d80af7123752aadcc9200767e046f0e00d.webp",
-        "source": "wikimedia",
-        "credit": "ZS Khumalo",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Somhlolo_National_Stadium.jpg",
-        "alt": "Le Somhlolo National Stadium, stade national de l'Eswatini à Lobamba",
-        "mots_cles": [
-          "Somhlolo National Stadium"
-        ],
-        "largeur": 1600,
-        "hauteur": 900
-      }
-    },
-    {
-      "id": "4a75644da099bab551155aa6e3e4e62ef44246c5",
-      "titre": "Premier League : Nicolas Jackson élu joueur d'octobre par les supporters",
-      "resume": "L'attaquant sénégalais d'Aston Villa a remporté le vote des fans de Premier League pour le mois d'octobre. Il est récompensé pour son efficacité devant le but, avec six réalisations en neuf matchs, juste avant de rejoindre les Lions pour affronter le Soudan.",
-      "theme": "foot",
-      "pays": [
-        "SN",
-        "GB"
-      ],
-      "competition": "Premier League",
-      "source_nom": "Senego",
-      "source_url": "https://senego.com/premier-league-nicolas-jackson-sacre-joueur-du-mois-doctobre_2022728.html",
-      "autres_sources": [
-        "https://wiwsport.com/2026/11/11/joj2026-deux-medailles-supplementaires-pour-le-senegal-can-des-sourds-2026-nicolas-jackson-mvp/"
-      ],
-      "publie_le": "2026-11-11T12:09:06.000Z",
-      "collecte_le": "2026-11-11T18:16:23.197Z",
-      "langue": "fr",
-      "slug": "premier-league-nicolas-jackson-elu-joueur-octobre-par-les-supporters-4a7564",
-      "article_url": "https://teiki5320.github.io/veille/articles/keurfoot/4a75644da099bab551155aa6e3e4e62ef44246c5.json",
-      "lecture_min": 1,
-      "image": {
-        "url": "https://teiki5320.github.io/veille/images/keurfoot/4a75644da099bab551155aa6e3e4e62ef44246c5.webp",
-        "source": "wikimedia",
-        "credit": "Timmy96",
-        "licence": "CC0",
-        "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Jackson_20042025_(1).jpg",
-        "alt": "Nicolas Jackson, attaquant international sénégalais",
-        "mots_cles": [
-          "Nicolas Jackson"
         ],
         "largeur": 1600,
         "hauteur": 900

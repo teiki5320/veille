@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "site": "keurfoot",
+  "id": "98760f44d36dab4c75ffaab0aa2944c39d793e20",
+  "slug": "coupe-de-la-caf-al-ahly-corrige-primeiro-de-agosto-4-0-pour-lancer-les-98760f",
+  "titre": "Coupe de la CAF : Al Ahly corrige Primeiro de Agosto (4-0) pour lancer les poules",
+  "chapo": "Al Ahly a frappé fort pour lancer sa campagne continentale, tandis que le Raja Casablanca a buté sur un adversaire togolais.",
+  "blocs": [
+    {
+      "intertitre": null,
+      "paragraphes": [
+        "Le champion d'Égypte a écrasé les Angolais de Primeiro de Agosto, avec un doublé de Taher Mohamed. À Casablanca, le Raja n'a pas trouvé la faille contre l'ASKO de Kara, et le score est resté vierge."
+      ]
+    },
+    {
+      "intertitre": "Des victoires plus courtes",
+      "paragraphes": [
+        "Les Marocains de l'AS FAR ont dominé Durban City (3-1), et Al Ahli Tripoli est allé s'imposer en Tanzanie chez Azam FC sur le score de 2-1.",
+        "Les Congolais de Maniema Union ont battu Singida Black Stars par deux buts à zéro. L'USM Alger, face au Real de Bamako, et le CS Sfaxien, contre les Black Bulls, ont gagné un à zéro."
+      ]
+    },
+    {
+      "intertitre": "Un match en suspens",
+      "paragraphes": [
+        "Un duel de ce premier tour n'a pas pu se jouer : les Zambiens de Red Arrows attendent de savoir qui sortira du barrage opposant Belouizdad à l'AS Douanes pour connaître leur adversaire."
+      ]
+    }
+  ],
+  "mots": 160,
+  "lecture_min": 1,
+  "theme": "foot",
+  "pays": [
+    "EG"
+  ],
+  "competition": "Coupe de la CAF",
+  "source_nom": "Africa Top Sports",
+  "source_url": "https://africatopsports.com/football/coupe-caf-tous-les-resultats-de-la-1re-journee-de-la-phase-de-groupes/",
+  "publie_le": "2026-11-29T22:24:39.000Z",
+  "redige_le": "2026-11-30T05:08:05.949Z",
+  "image": {
+    "url": "https://teiki5320.github.io/veille/images/keurfoot/98760f44d36dab4c75ffaab0aa2944c39d793e20.webp",
+    "source": "wikimedia",
+    "credit": "Crosskimo",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Al_Ahly_WE_stadium.jpg",
+    "alt": "Des joueurs d'Al Ahly lors d'un match",
+    "mots_cles": [
+      "Al Ahly SC"
+    ],
+    "largeur": 1600,
+    "hauteur": 900
+  }
+}

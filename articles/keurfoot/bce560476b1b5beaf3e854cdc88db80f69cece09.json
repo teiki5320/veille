@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "site": "keurfoot",
+  "id": "bce560476b1b5beaf3e854cdc88db80f69cece09",
+  "slug": "ligue-des-champions-caf-esperance-le-zamalek-et-pyramids-reussissent-bce560",
+  "titre": "Ligue des champions CAF : l'Espérance, le Zamalek et Pyramids réussissent leur entrée",
+  "chapo": "Les ténors du continent ont globalement bien commencé la nouvelle édition de la compétition reine des clubs africains, même si deux affiches ont accouché d'un partage.",
+  "blocs": [
+    {
+      "intertitre": null,
+      "paragraphes": [
+        "Le plus net des succès revient à la RS Berkane, qui a battu les Camerounais de Colombe Sportive par quatre buts à un, avec un triplé d'Oussama Lamlioui. L'Espérance de Tunis a, elle, dominé les Angolais de Wiliete sans trembler : Ribeiro, Belaïli et Jebali ont chacun marqué.",
+        "Côté égyptien, Pyramids FC a pris la mesure du MAS de Fès (2-0) et le Zamalek a battu le Club Africain, victoire étriquée mais précieuse."
+      ]
+    },
+    {
+      "intertitre": "Des matchs plus serrés",
+      "paragraphes": [
+        "Le MC Alger est reparti de Tanzanie avec les trois points, grâce à une réalisation de Soufiane Bayazid peu avant le coup de sifflet final. Simba et les Sud-Africains d'Orlando Pirates ont ensuite livré une rencontre animée, qui s'est achevée sur deux buts partout."
+      ]
+    },
+    {
+      "intertitre": "Deux scores vierges",
+      "paragraphes": [
+        "Petro Atlético et Nouadhibou se sont quittés sans avoir marqué, comme Horoya et les Soudanais d'Al-Hilal. Rendez-vous à la deuxième journée pour voir si les favoris confirment."
+      ]
+    }
+  ],
+  "mots": 177,
+  "lecture_min": 1,
+  "theme": "foot",
+  "pays": [
+    "TN"
+  ],
+  "competition": "Ligue des champions CAF",
+  "source_nom": "Africa Top Sports",
+  "source_url": "https://africatopsports.com/football/ligue-des-champions-caf-tous-les-resultats-journee/",
+  "publie_le": "2026-11-29T22:16:07.000Z",
+  "redige_le": "2026-11-30T05:08:05.949Z",
+  "image": {
+    "url": "https://teiki5320.github.io/veille/images/keurfoot/bce560476b1b5beaf3e854cdc88db80f69cece09.webp",
+    "source": "wikimedia",
+    "credit": "Credits to Mourad Ben Abdallah / Wikimedia Commons",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esperance_Tunis_Building.JPG",
+    "alt": "Des joueurs de l'Espérance sportive de Tunis lors d'un match",
+    "mots_cles": [
+      "Espérance sportive de Tunis"
+    ],
+    "largeur": 1600,
+    "hauteur": 900
+  }
+}
